@@ -1,0 +1,17 @@
+"Title" = "XircomRealport PCMCIA";
+"Bus Type" = "PCMCIA";
+"Family" = "Network";
+"Location" = "";
+"DMA Channels" = "";
+"Instance" = "0";
+"Class Names" = "XircomRealport";
+"Server Name" = "XircomRealportNetworkDriver";
+"Auto Detect IDs" = "MFR=Xircom,PART=CEM56";
+"I/O Ports" = "0x300-0x307";
+"Valid I/O Ports" = "0x300-0x307 0x2F8-0x2FF 0x2E8-0x2EF 0x3E8-0x3FF 0x3F8-0x3FF";
+"Memory Maps" = "";
+"IRQ Levels" = "10";
+"Valid IRQ Levels" = "2 3 4 5 7 9 10 11 15";
+"Help File" = "XircomRealport.rtfd";
+"Version" = "4.03";
+"Driver Version" = "PROGRAM:XircomRealportNetworkDriver PROJECT:drvEtherLink3-8 DEVELOPER:root BUILT:NO DATE SET (-B used)";
